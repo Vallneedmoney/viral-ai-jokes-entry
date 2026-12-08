@@ -9,8 +9,8 @@ the output is fully deterministic.
 import os
 
 JOKE = (
-    "My fitness tracker congratulated me on 10,000 steps, all of them "
-    "pacing between the fridge and the couch while I decided what to eat."
+    "My smartwatch says I burned 400 calories today, 380 of them from "
+    "opening the fridge, sighing, and closing it again."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
